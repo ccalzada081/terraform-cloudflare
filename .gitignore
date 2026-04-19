@@ -1,21 +1,59 @@
+# =========================
 # Terraform
+# =========================
+
+# Carpeta interna de Terraform
 .terraform/
+
+# Archivos de estado (muy importantes no subirlos)
 *.tfstate
 *.tfstate.*
+
+# Lock file (opcional, puedes subirlo si trabajas en equipo)
+.terraform.lock.hcl
+
+# Archivos de crash
 crash.log
 
+# Overrides (raros pero mejor ignorarlos)
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# =========================
 # Variables sensibles
+# =========================
+
+# Archivos con secretos (MUY IMPORTANTE)
 *.tfvars
 *.tfvars.json
+
+# =========================
+# Providers descargados (Windows exe en tu caso)
+# =========================
+*.exe
+
+# =========================
+# Editor / sistema
+# =========================
 
 # VS Code
 .vscode/
 
-# OS
+# Mac
 .DS_Store
 
-*.tfvars
-*.tfvars.json
-.terraform/
-*.tfstate
-*.tfstate.*
+# Windows
+Thumbs.db
+
+# =========================
+# Otros
+# =========================
+
+# Logs
+*.log
+
+# Archivos temporales
+*.tmp
+*.temp
