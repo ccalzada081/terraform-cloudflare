@@ -1,0 +1,21 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+
+# Variables sensibles
+*.tfvars
+*.tfvars.json
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+
+*.tfvars
+*.tfvars.json
+.terraform/
+*.tfstate
+*.tfstate.*
