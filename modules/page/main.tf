@@ -1,7 +1,16 @@
+terraform {
+  required_providers {
+    cloudflare = {
+      source  = "cloudflare/cloudflare"
+      version = "~> 4.0"
+    }
+  }
+}
+
 resource "cloudflare_pages_project" "mi_pagina" {
   account_id        = var.cloudflare_account_id
   name              = var.project_name
-  production_branch = "main"
+  production_branch = var.production_branch
 
 
 
